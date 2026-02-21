@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=4 uid="uid://etftdchpkvqp"]
 
 [ext_resource type="Texture2D" uid="uid://cwx33h2lnfa6e" path="res://resources/images/backgrounds/StartScreen_BG.png" id="1_h2yge"]
-[ext_resource type="Texture2D" uid="uid://cc8s8d1qtkpx4" path="res://resources/images/backgrounds/Terrain (16x16).png" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://dpj3wk7o0kduc" path="res://resources/images/backgrounds/Terrain (16x16).png" id="2_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://j67nrshlyv6o" path="res://resources/images/components/GameName.png" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://6w1v7wf7acvk" path="res://BaseSlime.tscn" id="5_lquwl"]
 
